@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy - Spendly{% endblock %}
+
+{% block content %}
+
+<section class="page-container privacy-content">
+    <h1>Privacy Policy</h1>
+
+    <section class="privacy-section">
+        <h2>Introduction</h2>
+        <p>Welcome to Spendly. We are committed to protecting your privacy and ensuring that your personal information is handled responsibly.</p>
+        <p>This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our expense tracking service.</p>
+        <p>Last updated: December 8, 2026</p>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Information We Collect</h2>
+        <p><strong>Personal Information:</strong> When you create an account, we collect your name and email address. This information is used to identify your account and send important communications.</p>
+
+        <p><strong>Expense Data:</strong> The financial data you enter into the application (expense amounts, categories, dates, descriptions) is collected for the purpose of tracking and analyzing your spending habits.</p>
+
+        <p><strong>Usage Data:</strong> We may collect information about how you use the service, including features accessed, time spent on the platform, and interactions with our support system.</p>
+    </section>
+
+    <section class="privacy-section">
+        <h2>How We Use Your Information</h2>
+        <p>We use the collected information to:</p>
+        <ul>
+            <li>Provide and maintain our service</li>
+            <li>Create and manage your account</li>
+            <li>Process your expense data and generate reports</li>
+            <li>Send technical notices, updates, and support messages</li>
+            <li>Respond to your comments and questions</li>
+            <li>Improve our service based on user feedback</li>
+        </ul>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Data Storage and Security</h2>
+        <p>Your data is stored on secure servers located in regions that comply with applicable data protection laws. We use industry-standard encryption for data at rest and in transit.</p>
+
+        <p>We implement reasonable security measures to protect your information from unauthorized access, disclosure, alteration, and destruction. However, no internet transmission or electronic storage can be guaranteed 100% secure.</p>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Data Sharing</h2>
+        <p>We do not sell your personal information to third parties. We may share data only in the following circumstances:</p>
+        <ul>
+            <li><strong>Service Providers:</strong> With trusted third-party vendors who perform services on our behalf (e.g., cloud hosting), under strict confidentiality agreements.</li>
+            <li><strong>Legal Requirements:</strong> To comply with applicable laws, regulations, or legal processes, including responding to subpoenas and court orders.</li>
+            <li><strong>Business Transfers:</strong> In connection with a merger, sale of company assets, financing, or acquisition of all or a portion of our business.</li>
+        </ul>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Your Rights</h2>
+        <p>You have the following rights regarding your personal data:</p>
+        <ul>
+            <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+            <li><strong>Correction:</strong> Request correction of inaccurate or incomplete information.</li>
+            <li><strong>Deletion:</strong> Request deletion of your account and all associated data.</li>
+            <li><strong>Export:</strong> Request a portable copy of your expense data in CSV or JSON format.</li>
+            <li><strong>Opt-out:</strong> Opt out of certain promotional communications at any time.</li>
+        </ul>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Cookies and Tracking Technologies</h2>
+        <p>We may use cookies and similar tracking technologies to enhance your experience. These help us understand how you use our service and allow us to improve functionality.</p>
+
+        <p>You can control cookies through your browser settings. However, disabling cookies may limit some features of our service.</p>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Children's Privacy</h2>
+        <p>Our service is not intended for use by individuals under the age of 18. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with data, please contact us.</p>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Third-Party Links</h2>
+        <p>Our service may contain links to third-party websites. We are not responsible for the privacy practices or content of these sites. We encourage you to review the privacy policies of any third-party sites you visit.</p>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the effective date.</p>
+
+        <p>We encourage you to review this Privacy Policy periodically for any changes.</p>
+    </section>
+
+    <section class="privacy-section">
+        <h2>Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or our privacy practices, please contact us through our support channels.</p>
+        <p>You may also contact Data Protection Officers directly at: dpo@spendly.dev</p>
+    </section>
+
+</section>
+
+<style>
+.privacy-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.privacy-content h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: 3rem;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+}
+
+.privacy-content h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.privacy-section {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.privacy-section p,
+.privacy-section li {
+    font-size: 1rem;
+}
+
+.privacy-section ul {
+    margin: 0.5rem 0;
+    padding-left: 1.5rem;
+}
+
+.privacy-section strong {
+    color: var(--text-primary);
+}
+</style>
+
+{% endblock %}

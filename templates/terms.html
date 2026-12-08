@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions - Spendly{% endblock %}
+
+{% block content %}
+
+<section class="page-container terms-content">
+    <h1>Terms and Conditions</h1>
+
+    <section class="terms-section">
+        <h2>Acceptance of Terms</h2>
+        <p>By accessing and using Spendly, the expense tracking application ("Service"), you agree to be bound by these Terms and Conditions. If you do not agree to abide by these terms, please do not use this service.</p>
+        <p>These terms were last updated: December 8, 2026</p>
+    </section>
+
+    <section class="terms-section">
+        <h2>Use of Service</h2>
+        <p>Spendly is a personal finance tracking tool designed to help you monitor and manage your expenses. The service allows you to:</p>
+        <ul>
+            <li>Create and maintain accounts to track your financial data</li>
+            <li>Log and categorize your expenses</li>
+            <li>View visual representations of your spending patterns</li>
+            <li>Export your financial data in various formats</li>
+        </ul>
+        <p>You agree to provide accurate information when creating an account and maintaining your profile.</p>
+    </section>
+
+    <section class="terms-section">
+        <h2>User Data</h2>
+        <p><strong>Data Collection:</strong> Spendly collects information you choose to enter, including expense amounts, categories, dates, descriptions, and notes. We do not collect sensitive personal information beyond what is necessary for account creation.</p>
+
+        <p><strong>Data Storage:</strong> Your financial data is stored securely on our servers. We implement industry-standard security measures to protect your information from unauthorized access.</p>
+
+        <p><strong>Data Privacy:</strong> We do not sell, trade, or share your expense data with third parties without your consent. Your data is used solely for the purposes of providing the service you requested.</p>
+
+        <p><strong>Data Ownership:</strong> You retain ownership of all data you enter into Spendly. However, you grant us a license to store and process this data as necessary to provide the service.</p>
+
+        <p><strong>Data Export:</strong> At any time, you may export your data in CSV or JSON format. You may also request deletion of your account and all associated data by contacting our support team.</p>
+    </section>
+
+    <section class="terms-section">
+        <h2>Limitations of Liability</h2>
+        <p>Spendly is provided on an "as-is" and "as-available" basis without any warranties, expressed or implied. We do not warrant that the service will be uninterrupted, error-free, or secure against all potential threats.</p>
+
+        <p>To the fullest extent permitted by law, Spendly shall not be liable for any indirect, incidental, special, consequential, or punitive damages resulting from your use of or inability to use the service.</p>
+
+        <p>Your use of Spendly is at your own risk. We strongly recommend that you maintain local backups of your financial data.</p>
+    </section>
+
+    <section class="terms-section">
+        <h2>Changes to Terms</h2>
+        <p>We reserve the right to modify these Terms and Conditions at any time. When we make changes, we will update the "last updated" date at the top of this page.</p>
+
+        <p>Certain changes may require your explicit consent. In such cases, we will provide notice before implementing material changes that affect your rights or obligations.</p>
+
+        <p>Your continued use of the service after any changes to these terms constitutes acceptance of those changes.</p>
+    </section>
+
+    <section class="terms-section">
+        <h2>Contact Us</h2>
+        <p>If you have any questions about these Terms and Conditions, please contact us through our support channels.</p>
+    </section>
+
+</section>
+
+<style>
+.page-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.terms-content h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: 3rem;
+    color: var(--text-primary);
+    margin-bottom: 2rem;
+}
+
+.terms-content h2 {
+    font-family: "DM Serif Display", serif;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.terms-section {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.terms-section p,
+.terms-section li {
+    font-size: 1rem;
+}
+
+.terms-section ul {
+    margin: 0.5rem 0;
+    padding-left: 1.5rem;
+}
+
+.terms-section strong {
+    color: var(--text-primary);
+}
+</style>
+
+{% endblock %}
